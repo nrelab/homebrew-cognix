@@ -1,0 +1,8 @@
+# Trust policy for nrelab/cognix-agent-worker's update_homebrew_formula.yml
+# workflow, which opens version-bump PRs via `brew bump --open-pr`.
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: "repo:nrelab(@261168957)?/cognix-agent-worker(@1485940875)?:.*"
+
+permissions:
+  contents: write
+  pull_requests: write
