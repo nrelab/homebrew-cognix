@@ -29,6 +29,7 @@ class CognixAgentWorker < Formula
   livecheck do
     url "https://github.com/nrelab/cognix-agent-worker"
     strategy :github_latest
+    regex(/v?(\d{4}-\d{2}-\d{2}-\d{2}-\d{2}-\d{2})/)
   end
 
   def install
