@@ -1,28 +1,28 @@
 class CognixAgentWorker < Formula
   desc "Cognix self-hosted agent worker"
   homepage "https://github.com/nrelab/cognix-agent-worker"
-  version "2026-12-06-19-26-59"
+  version "2026-12-13-05-26-09"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nrelab/cognix-agent-worker/releases/download/v#{version}/cognix-agent-worker-darwin-arm64.tar.gz"
-      sha256 "e21f522a7cfbef23e7f08d5b689e7bab0cad0f6666d4c852bc952031cffc6ef9"
+      sha256 "1e955fef21bc39af068af9eba0352f678c60b7179876e471ea18d6ba11d94366"
     end
     on_intel do
       url "https://github.com/nrelab/cognix-agent-worker/releases/download/v#{version}/cognix-agent-worker-darwin-amd64.tar.gz"
-      sha256 "47c924c829ed83e619158feedf7cff5bb97b747f9841f888a2ac192dc74b3679"
+      sha256 "ba59290540ea61de265a89cf09c007cb1cd8be7f720f631cbd772dfd7739d968"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nrelab/cognix-agent-worker/releases/download/v#{version}/cognix-agent-worker-linux-arm64.tar.gz"
-      sha256 "b44e02cac374b622483dd45b57c8b214ee1400084df68184fa7d01500b138362"
+      sha256 "06e42cfd98d755bbcfe98f6e13f2dc89c634d323ea336cc26d11e402d39229e2"
     end
     on_intel do
       url "https://github.com/nrelab/cognix-agent-worker/releases/download/v#{version}/cognix-agent-worker-linux-amd64.tar.gz"
-      sha256 "b95a8ef23eefffa8ef4cf8966eaf078137a6d980773ebb078aef8d9944649163"
+      sha256 "0328c6c78b18ace2ff35a196b1ff5289864e1e5e0dc262e61254006715efbc28"
     end
   end
 
