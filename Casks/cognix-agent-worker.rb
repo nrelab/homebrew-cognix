@@ -2,11 +2,11 @@ cask "cognix-agent-worker" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "2026-12-30-18-38-47"
-  sha256 arm:          "a13ef2a1b718ba14db9003f90d5294dc7d4d70cb7e60c73de06a3f015627fabe",
-         intel:        "51393e1ede7011b60b1f2aa8d9dfb7f70036c6d09eeb9a3b6be60c51dd3980ab",
-         arm64_linux:  "30ab37d172840310f73ef8e5d91d4d40ac138274e227a846bc99d599d3b37e86",
-         x86_64_linux: "65aed8d0496cee53fab2c7db2e94d012dca255caa7dd64b0633dc5139340675a"
+  version "2026-12-30-19-24-27"
+  sha256 arm:          "cd36dd26ed0a250307db81af72c367f9634f7a2587bfc62f05a0dd7db1944c2a",
+         intel:        "2db470b69ecf3b0482d7bb9836f01709487f9a2722948e871352c6ccaf55332b",
+         arm64_linux:  "fc3f9ca8a3ae169d0679f13a2e547e9ac7a6706f37f5cede6fd9b1f3ed6f18ec",
+         x86_64_linux: "7788f79617d06c4ce49ca45fe821737746a6915736bb5727ff42cda073386b6d"
 
   url "https://github.com/nrelab/cognix-agent-worker/releases/download/v#{version}/cognix-agent-worker-#{os}-#{arch}.tar.gz"
   name "Cognix Agent Worker"
